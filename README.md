@@ -1,2 +1,7 @@
-# 4-bit-Ripple-Carry-Adder
-Hierarchical design with full adders and carry propagation
+**What You Learn**
+Create modular arithmetic circuits and understand ripple carry propagation through bit slices.
+
+**Key Concepts**
+- `generate` block
+- Carry propagation
+- Hierarchical and modular design
